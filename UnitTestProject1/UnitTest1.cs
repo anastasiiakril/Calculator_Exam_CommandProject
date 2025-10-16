@@ -17,14 +17,17 @@ namespace UnitTestProject1
         [TestMethod]
         public void Calc_Add_FromDB()
         {
-
+            //AAA
+            //Arrange
             long a = Convert.ToInt64(TestContext.DataRow["a"]);
             long b = Convert.ToInt64(TestContext.DataRow["b"]);
             long expected = Convert.ToInt64(TestContext.DataRow["r"]);
 
 
-
+            //Act
             long actual = CalcClass.Add(a, b);
+
+            //Assert
             Assert.AreEqual(expected, actual);
 
 
